@@ -8,8 +8,15 @@ motifs. Funniest word last.
 """
 import os
 
+# Candidate scoring (surprise / specificity / image / tightness):
+# - spare-pillow jealousy: fresh but the grievance is generic furniture envy.
+# - fluffing-as-evidence-shaking: visual, but "guests" needs setup words.
+# - snoring witness who can't testify: tight, snoring is a crowded motif.
+# - 3 a.m. secrets vs neck divorce (chosen): pillow-only grievance (it hears
+#   the confessions AND takes the neck blame), specific time detail, and the
+#   funniest word lands last.
 LINE = (
-    "I know secrets your therapist doesn't, yet somehow "
+    "I know 3 a.m. secrets your therapist doesn't, yet somehow "
     "I'm the one your neck is divorcing."
 )
 
